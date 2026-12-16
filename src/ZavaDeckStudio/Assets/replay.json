@@ -1,0 +1,287 @@
+{
+  "Recordings": [
+    {
+      "Fingerprint": "alocalaidiscoverydayforcontosoclinics|8|External|Light|FullScript|True",
+      "Topic": "A local AI discovery day for Contoso Clinics",
+      "SlideCount": 8,
+      "Audience": "External",
+      "Detail": "Light",
+      "Notes": "FullScript",
+      "Model": "phi-4-mini",
+      "ModelId": "Phi-4-mini-instruct-generic-gpu:5",
+      "Device": "GPU",
+      "Accelerator": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
+      "ExecutionProvider": "WebGPU",
+      "RecordedAt": "2026-12-16T11:35:07.8728907Z",
+      "Calls": {
+        "outline": {
+          "Text": "DECK TITLE: Empower Contoso Clinics with On-Device AI\n\nSUBTITLE: Discover AI applications to transform patient care and operations\n\nSLIDE 1: Setting the Scene | The rise of healthcare technology demands Contoso Clinics to adopt cutting-edge solutions for improved patient services and operational efficiency.\n\nSLIDE 2: Current Challenge | Manual data handling and policy queries currently hinder staff productivity and patient satisfaction.\n\nSLIDE 3: Three Pillars | On-device AI applications, staff training, and data privacy measures.\n\nSLIDE 4: How it Works | 1. Exploring use cases 2. Hands-on prototyping 3. Prioritizing applications 4. Testing and iteration.\n\nSLIDE 5: Outcomes to Expect | Enhanced data handling 2. Improved policy adherence 3. Increased staff confidence and patient satisfaction.\n\nSLIDE 6: Next Steps | Join our workshop to unlock the power of on-device AI in healthcare settings and transform your operations.\n\nOPENING NOTES: Today, Contoso Clinics faces the challenge of manual data handling and policy queries. By leveraging on-device AI applications and staff training, you can achieve improved data handling and policy adherence while boosting staff confidence and patient satisfaction. Let\u0027s transform your operations together!",
+          "Tokens": 246,
+          "TokensPerSecond": 33
+        },
+        "slide:3:Bullets": {
+          "Text": "TITLE: Setting the Scene\n\n- Rising healthcare challenges\n- Need for tech adoption\n- Opportunity for improvement\n\nNOTES: In today\u0027s rapidly evolving healthcare landscape, Contoso Clinics faces the pressing need to embrace cutting-edge technology solutions. The pressures to provide better patient services and achieve operational efficiency drive the urgency for Contoso Clinics to adopt such advancements. With rising healthcare challenges and the need for tech adoption, Contoso Clinics stands at a pivotal moment to seize the opportunities for improvement. Next, we discuss the current challenges Contoso Clinics faces in healthcare technology.",
+          "Tokens": 110,
+          "TokensPerSecond": 28.5
+        },
+        "slide:4:TwoColumn": {
+          "Text": "TITLE: Current Challenge\n\nLEFT: Manual Workflows\n- Time-consuming data handling\n- Inefficient policy query resolutions\n\nRIGHT: AI Empowerment\n- Quick data summarization\n- Instant policy question answers\n\nNOTES: Right now, Contoso Clinic staff spend a lot of time manually handling data and resolving policy queries. This slows down their productivity and can affect patient satisfaction. On the other hand, imagine a scenario where staff can quickly summarize visit notes and instantly answer policy questions, all while keeping patient data secure on the device. This slide will now transition to discussing how Zava can help achieve this improved workflow.",
+          "Tokens": 124,
+          "TokensPerSecond": 28.9
+        },
+        "slide:5:ThreeCards": {
+          "Text": "TITLE: Three Pillars\n\nCARD: On-device AI Applications | Exploring practical applications for staff and patients.\nCARD: Staff Training | Equipping staff to effectively utilize AI tools in their workflow.\nCARD: Data Privacy | Ensuring patient data remains secure and local to the device.\n\nNOTES: Today we\u0027re discussing the three pillars of our approach to empower Contoso Clinics. First is on-device AI applications \u2014 we\u0027re exploring practical applications for staff and patients. Next is staff training \u2014 equipping staff to effectively utilize AI tools in their workflow. Finally, data privacy \u2014 ensuring patient data remains secure and local to the device. Next slide will discuss how it works.",
+          "Tokens": 130,
+          "TokensPerSecond": 30.4
+        },
+        "slide:6:Process": {
+          "Text": "TITLE: Exploring and prototyping use cases\n\nSTEP: Exploring use cases | Work together to identify needs and opportunities in Contoso Clinics\n\nSTEP: Hands-on prototyping | Create a prototype to address one of the prioritized use cases\n\nSTEP: Prioritizing applications | Rank the remaining use cases by value and effort to focus efforts\n\nSTEP: Testing and iteration | Refine the prototype and repeat the cycle to improve functionality and user satisfaction\n\nNOTES: Let\u0027s kick off the workshop by gathering together to brainstorm and identify key needs and opportunities within Contoso Clinics. Next, we\u0027ll shift our focus to prototyping \u2013 crafting a tangible solution to one of our prioritized use cases. After prototyping, we\u0027ll rank the remaining use cases by assessing their value and the effort needed to implement them. This will help us prioritize our efforts effectively. Finally, we\u0027ll move to the cycle of testing and iteration \u2013 refining our prototyping and repeating the cycle to achieve improved functionality and greater satisfaction for our users. Next slide!",
+          "Tokens": 198,
+          "TokensPerSecond": 28.9
+        },
+        "slide:7:ThreeCards": {
+          "Text": "TITLE: Tangible Outcomes\n\nCARD: Enhanced data handling | Improved note summarization and data privacy\n\nCARD: Improved policy adherence | Easier policy question answers and compliance assurance\n\nCARD: Increased staff confidence and patient satisfaction | Higher staff satisfaction and better patient experiences\n\nNOTES: By the end of the workshop, Contoso Clinics will have a prioritized list of data handling improvements and policy adherence enhancements. Staff will feel more confident in managing data and policy-related tasks. Additionally, patients will likely notice better experiences due to improved data handling and policy adherence. Next, we will discuss prototyping and implementation strategies.",
+          "Tokens": 120,
+          "TokensPerSecond": 22.8
+        },
+        "slide:8:Closing": {
+          "Text": "TITLE: Next Steps in AI Adoption\n\nMESSAGE: Time to expand Contoso Clinics\u0027 capabilities with cutting-edge technology.\n\nNOTES: Today we\u0027ve explored the vast potential of on-device AI to empower Contoso Clinics. Let\u0027s take our newfound understanding and put it into action. Join our upcoming workshop to deepen your expertise and help Contoso Clinics achieve operational excellence. Next step, sign-up for the workshop. Next step, team collaboration. Next step, prototyping success. Let\u0027s move forward together and make a difference in healthcare. Next slide.",
+          "Tokens": 106,
+          "TokensPerSecond": 22
+        },
+        "slide:8:Closing:retry": {
+          "Text": "TITLE: Next Steps in AI Adoption\n\nMESSAGE: Let\u0027s take Contoso Clinics\u0027 journey forward with practical AI applications.\n\n- Join our workshop to master on-device AI in healthcare settings.\n- Schedule a session to discuss customized AI solutions for your needs.\n- Engage in a hands-on workshop to build confidence in applying AI.\n\nNOTES: Today we\u0027ve explored the vast potential of on-device AI for Contoso Clinics. We\u0027ve seen how it can simplify tasks and empower our staff. Next, we offer a workshop to help you master this technology. Afterward, we can arrange a session tailored to your specific needs. Finally, let\u0027s take a hands-on workshop to build confidence in applying AI to your operations. Together, we\u0027ll unlock the power of on-device AI and transform your healthcare services. Shall we take the first step towards a smarter Contoso Clinics?",
+          "Tokens": 167,
+          "TokensPerSecond": 23.4
+        }
+      },
+      "Label": "Recorded on this PC\u0027s GPU with phi-4-mini, 16 Dec 2026 11:35"
+    },
+    {
+      "Fingerprint": "smarterstoreswithanondeviceaiassistant|10|External|Balanced|TalkingPoints|True",
+      "Topic": "Smarter stores with an on-device AI assistant",
+      "SlideCount": 10,
+      "Audience": "External",
+      "Detail": "Balanced",
+      "Notes": "TalkingPoints",
+      "Model": "phi-4-mini",
+      "ModelId": "Phi-4-mini-instruct-generic-gpu:5",
+      "Device": "GPU",
+      "Accelerator": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
+      "ExecutionProvider": "WebGPU",
+      "RecordedAt": "2026-12-16T11:34:17.6893538Z",
+      "Calls": {
+        "outline": {
+          "Text": "DECK TITLE: Transform Retail Operations\n\nSUBTITLE: Introducing Smart AI to Northwind Retail\n\nSLIDE 1: Setting the Scene | The retail landscape is rapidly evolving, presenting new challenges and opportunities for operational efficiency and customer satisfaction.\n\nSLIDE 2: Time-Saving Potential | Our pilot demonstrated a 40-minute reduction in administrative tasks per shift, translating to significant time and cost savings.\n\nSLIDE 3: Current Challenges | Manual queries and inventory checks can be time-consuming and prone to errors, impacting staff productivity and customer experience.\n\nSLIDE 4: Pillars of Smart AI | On-device assistance, policy adherence, and inventory gap alerts \u2014 our three pillars ensure a seamless transition to smarter operations.\n\nSLIDE 5: How Smart AI Works | Step 1: On-device deployment Step 2: Instant query response Step 3: Automated policy checks Step 4: Early inventory gap alerts \u2014 a four-step process to operational transformation.\n\nSLIDE 6: Benefits for Northwind Retail | Enhanced staff productivity, improved customer service, and data-driven decision-making \u2014 Smart AI brings tangible improvements to your operations.\n\nSLIDE 7: Tangible Outcomes | Time savings per shift, reduction in manual errors, and improved staff training \u2014 Smart AI delivers clear and measurable results.\n\nSLIDE 8: Next Steps Together | Let\u0027s shape a pilot program tailored to Northwind Retail\u0027s needs \u2014 Join us for a workshop to unlock Smart AI\u0027s full potential in your stores.\n\nOPENING NOTES: Today, we\u0027re here to discuss a cutting-edge solution \u2014 Smart AI \u2014 and how it can revolutionize Northwind Retail\u0027s store operations.",
+          "Tokens": 325,
+          "TokensPerSecond": 33.6
+        },
+        "slide:3:Bullets": {
+          "Text": "TITLE: Setting the Scene\n\n- Evolving retail demands agility and innovation.\n- Smart AI offers a competitive edge in operational efficiency.\n- Northwind Retail stands to benefit from cutting-edge technology.\n- Zava\u0027s Smart AI is ready to transform Northwind Retail\u0027s operations.\n\nNOTES: As the retail landscape rapidly changes, Northwind Retail faces the challenge of keeping pace with emerging trends and customer expectations. Smart AI presents a timely solution to help Northwind Retail achieve operational excellence and customer satisfaction. Zava\u0027s Smart AI is uniquely positioned to provide Northwind Retail with the cutting-edge technology needed to thrive in today\u0027s competitive environment.",
+          "Tokens": 124,
+          "TokensPerSecond": 31.4
+        },
+        "slide:4:KeyStat": {
+          "Text": "TITLE: Time-Saving Potential\n\nSTAT: 40 minutes per shift\n\nLABEL: Time and Cost Savings in Retail Operations\n\n- Major reduction in administrative tasks\n- Improved staff productivity and morale\n- Enhanced customer service and satisfaction\n\nNOTES: This figure highlights the efficiency our Smart AI brings to Northwind Retail stores. By minimizing time spent on administrative tasks, staff can dedicate more time to customer interactions and sales activities. This not only boosts productivity but also contributes to better customer experiences and satisfaction levels.",
+          "Tokens": 100,
+          "TokensPerSecond": 31.1
+        },
+        "slide:5:TwoColumn": {
+          "Text": "TITLE: Current Challenges\n\nLEFT: Time-Consuming Tasks\n- Manual queries and inventory checks can be time-consuming and prone to errors.\n- Staff productivity and customer experience can suffer.\n- Lack of real-time data can lead to inefficiencies.\n\nRIGHT: Smart AI Assistant\n\nNOTES: Northwind Retail currently faces challenges with manual tasks that hinder efficiency and customer satisfaction. Introducing Smart AI Assistant can transform these tasks into streamlined operations.",
+          "Tokens": 86,
+          "TokensPerSecond": 28.7
+        },
+        "slide:5:TwoColumn:retry": {
+          "Text": "TITLE: Current Challenges\n\nLEFT:\n- Time-consuming manual queries and inventory checks\n- High risk of errors and customer dissatisfaction\n- Limited staff productivity and learning opportunities\n\nRIGHT:\n- Smart AI offers instant answers and inventory alerts\n- Reduced manual tasks and increased accuracy\n- Enhanced staff training and customer satisfaction\n\nNOTES: Northwind Retail faces common issues in retail operations. Manual tasks often lead to inefficiencies and errors. Smart AI presents a modern solution to overcome these challenges.",
+          "Tokens": 95,
+          "TokensPerSecond": 26.3
+        },
+        "notes:5:TwoColumn": {
+          "Text": "NOTES: Let\u0027s discuss the everyday challenges Northwind Retail faces. Manual queries and inventory checks can be time-consuming and prone to errors, impacting staff productivity and customer experience. Zava\u0027s on-device AI assistant can transform these tasks into a seamless process.",
+          "Tokens": 50,
+          "TokensPerSecond": 26.7
+        },
+        "slide:6:ThreeCards": {
+          "Text": "TITLE: Pillars of Smart AI\n\nCARD: On-device Assistance | Seamless integration within the store environment.\nCARD: Policy Adherence | Ensures staff actions comply with guidelines.\nCARD: Inventory Gap Alerts | Preemptively notifies staff of stock needs.\n\nNOTES: Each pillar contributes to a cohesive strategy. On-device assistance means the AI operates right in the store, avoiding data transfer issues. Policy adherence guarantees staff actions align with Northwind Retail\u0027s standards. Inventory gap alerts help staff anticipate stock needs before the store opens. Together, they create a smarter operational model.",
+          "Tokens": 115,
+          "TokensPerSecond": 30.3
+        },
+        "slide:7:Process": {
+          "Text": "TITLE: How Smart AI Works\n\nSTEP: On-device deployment | Smart AI operates right in the store, avoiding cloud dependency and data exposure.\n\nSTEP: Instant query response | The AI instantly answers queries, streamlining tasks and reducing wait times.\n\nSTEP: Automated policy checks | The system checks adherence to store guidelines and procedures in real-time.\n\nSTEP: Early inventory gap alerts | Smart AI alerts staff to low stock levels before the store opens, avoiding customer dissatisfaction.\n\nNOTES: This Smart AI operates seamlessly within Northwind Retail stores. No data leaves the premises, ensuring data privacy and integrity.",
+          "Tokens": 117,
+          "TokensPerSecond": 27.7
+        },
+        "notes:7:Process": {
+          "Text": "NOTES: Let\u0027s demystify Smart AI. It\u0027s not just tech; it\u0027s a game-changer for Northwind Retail. By embedding Smart AI in your stores, you empower your team to perform tasks instantly and keep operations smooth and efficient. This slide outlines Smart AI\u0027s four key steps \u2014 a blueprint for a modernized retail environment.",
+          "Tokens": 67,
+          "TokensPerSecond": 26.4
+        },
+        "slide:8:Bullets": {
+          "Text": "TITLE: Benefits for Northwind Retail\n\n- Enhanced staff productivity and learning\n- Improved customer service and satisfaction\n- Data-driven decision-making and inventory control\n\nNOTES: Smart AI boosts staff efficiency and training. Customer experiences improve with intelligent assistance. Smart data aids in inventory management and informed choices.",
+          "Tokens": 59,
+          "TokensPerSecond": 25.4
+        },
+        "notes:8:Bullets": {
+          "Text": "NOTES: We envision Northwind Retail stores where staff effortlessly navigate tasks and customers feel genuinely assisted. Our Smart AI assistant streamlines operations, ensuring staff can dedicate more time to customer interactions and learning. By joining forces, Northwind Retail can achieve unmatched operational efficiency and customer satisfaction.",
+          "Tokens": 56,
+          "TokensPerSecond": 25.2
+        },
+        "slide:9:ThreeCards": {
+          "Text": "TITLE: Tangible Outcomes\n\nCARD: Time Savings | Staff save 40 minutes per shift on admin tasks.\nCARD: Error Reduction | Smart AI reduces manual errors by assisting staff.\nCARD: Enhanced Training | Smart AI aids in training new staff, improving retention and understanding.\n\nNOTES: Emphasize the practical impact Smart AI has on everyday operations. Highlight the reduction in manual tasks and errors, and the improvement in training efficiency. This sets the expectation for the tangible benefits Northwind Retail can achieve.",
+          "Tokens": 100,
+          "TokensPerSecond": 28.9
+        },
+        "slide:10:Closing": {
+          "Text": "TITLE: Next Steps Together\n\nMESSAGE: Let\u0027s move forward together by shaping a Smart AI pilot program tailored to Northwind Retail\u0027s needs.\n\n- Join our workshop to unlock Smart AI\u0027s full potential in your stores.\n- Schedule a session to discuss Smart AI implementation in your operations.\n- Experience Smart AI firsthand to see the improvements in your store workflow.\n\nNOTES: This slide summarizes the Smart AI presentation and emphasizes collaboration and customization. We invite Northwind Retail to take the next step by joining our workshop, scheduling a session to discuss Smart AI implementation in your operations, or experiencing Smart AI firsthand to see the improvements in your store workflow. Together, we can achieve remarkable results and transform Northwind Retail\u0027s store operations.",
+          "Tokens": 142,
+          "TokensPerSecond": 31.8
+        }
+      },
+      "Label": "Recorded on this PC\u0027s GPU with phi-4-mini, 16 Dec 2026 11:34"
+    },
+    {
+      "Fingerprint": "acirculardeviceprogrammeforfabrikamschoolstrust|13|External|Detailed|TalkingPoints|True",
+      "Topic": "A circular device programme for Fabrikam Schools Trust",
+      "SlideCount": 13,
+      "Audience": "External",
+      "Detail": "Detailed",
+      "Notes": "TalkingPoints",
+      "Model": "phi-4-mini",
+      "ModelId": "Phi-4-mini-instruct-generic-gpu:5",
+      "Device": "GPU",
+      "Accelerator": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
+      "ExecutionProvider": "WebGPU",
+      "RecordedAt": "2026-12-16T11:31:13.9492829Z",
+      "Calls": {
+        "outline": {
+          "Text": "DECK TITLE: Sustainable Tech in Schools\nSUBTITLE: Empowering education through circular technology\nPART 1: Setting the Scene\nPART 2: The Opportunity in Numbers\nPART 3: Outcomes and Next Steps\nSLIDE 1: Setting the Scene | The urgency of sustainable tech in modern education\nSLIDE 2: The Opportunity in Numbers | Keeping 9,000 devices in use saves resources and money\nSLIDE 3: Current Challenge | High costs and environmental impact of frequent tech upgrades\nSLIDE 4: Better Approach | Circular device program offers a sustainable and cost-effective solution\nSLIDE 5: Three Pillars | Refurbished devices, take-back service, and offline AI tools\nSLIDE 6: How it Works | Steps from pilot to sustained program and data privacy\nSLIDE 7: Benefits for Stakeholders | Cost savings, environmental impact reduction, data privacy assurance\nSLIDE 8: Tangible Outcomes | Refurbished devices in use, reduced e-waste, improved data privacy\nOPENING NOTES: Today, we\u0027re discussing a cutting-edge circular device program by Zava for schools like yours. This program not only benefits the environment and budget but also secures data privacy in modern classrooms. Let\u0027s dive in and discover how it can transform your educational technology strategy.",
+          "Tokens": 266,
+          "TokensPerSecond": 29.2
+        },
+        "slide:4:Bullets": {
+          "Text": "TITLE: Setting the Scene\n\n- Rising environmental concerns demand tech solutions.\n- Sustainable tech appeals to modern values and regulations.\n- Educational institutions increasingly adopt green initiatives.\n- Zava\u0027s circular device program answers modern challenges.\n\nNOTES: Sustainable technology is not just a preference but a necessity in today\u0027s context. Educational institutions face rising environmental concerns and increasingly adopt green initiatives to comply with regulations and modern values. Zava\u0027s circular device program is uniquely positioned to help schools meet these modern challenges by providing a sustainable tech solution.",
+          "Tokens": 102,
+          "TokensPerSecond": 28.8
+        },
+        "slide:5:KeyStat": {
+          "Text": "TITLE: Keeping 9,000 devices in use saves resources and money\n\nSTAT: 9,000 devices kept in use last year\n\nLABEL: High impact of circular device program\n\n- Refurbished laptops extend technology availability in schools.\n- Take-back service maximizes the lifecycle of electronic devices.\n- On-device data storage secures information and reduces data breach risks.\n\nNOTES: This figure highlights the scale of our program\u0027s success in preserving technology in schools. Refurbishing and responsibly managing electronic devices not only saves resources and money but also contributes to environmental sustainability and data security.",
+          "Tokens": 117,
+          "TokensPerSecond": 27.8
+        },
+        "slide:6:TwoColumn": {
+          "Text": "TITLE: High Costs and Environmental Impact\n\nLEFT: Current Challenge\n- High costs of frequent tech upgrades\n- Environmental impact of discarded devices\n- Limited access to modern technology in schools\n\nRIGHT: Better Approach\n- Sustainable circular device program\n- Cost-effective and eco-friendly tech strategy\n- Improved tech access and modern learning tools\n\nNOTES: High costs and environmental impact currently hinder schools\u0027 tech upgrades. Zava\u0027s circular device program offers a sustainable and cost-effective alternative. This approach not only saves resources and money but also significantly reduces environmental impact. Additionally, it ensures improved access to modern technology and learning tools in schools.",
+          "Tokens": 125,
+          "TokensPerSecond": 28.6
+        },
+        "slide:8:ThreeCards": {
+          "Text": "TITLE: Three Pillars\n\nCARD: Sustainable Solution | Three key elements provide a circular program.\n\nCARD: Refurbished Devices | Three-year cycle of refurbished laptops.\n\nCARD: Take-back Service | Repair, reuse, recycle program for maximum lifecycle.\n\nNOTES: Sustainable program rests on refurbished devices cycle and take-back service. Refurbished laptops offer cost-effective learning tools. Take-back program maximizes lifecycle and reduces waste. All three elements together create a sustainable learning environment.",
+          "Tokens": 94,
+          "TokensPerSecond": 27.5
+        },
+        "slide:9:Process": {
+          "Text": "TITLE: How it Works - Three Pillars in Action\n\nSTEP: Refurbished Devices | High-quality refurbished laptops ensure technology stays modern and students benefit from the latest tech.\n\nSTEP: Take-back Service | After three years, Zava takes back the devices to repair, reuse, or recycle, promoting environmental sustainability.\n\nSTEP: Offline AI Tools | On-device AI tools provide teachers and students with cutting-edge technology that operates independently of internet connectivity.\n\nSTEP: Pilot and Evaluation | Launch a pilot program in two schools to assess the program\u0027s effectiveness and gather data for improvement.\n\nNOTES: This step-by-step guide outlines the operational phases of Zava\u0027s circular device program. Refurbished devices offer modern technology to schools. The take-back service contributes to environmental efforts. Offline AI tools ensure technology is available even in low-connectivity settings. Testing the program in a pilot phase allows for evaluation and data-driven improvements.",
+          "Tokens": 181,
+          "TokensPerSecond": 30.2
+        },
+        "slide:10:Bullets": {
+          "Text": "TITLE: How it Works - Benefits Unveiled\n\n- Refurbished laptops provide consistent tech support.\n- Take-back service guarantees data integrity and reuse.\n- Annual reports offer transparency and trust-building.\n- On-device AI tools empower teachers and students.\n- Data privacy ensured by keeping data on the device itself.\n\nNOTES: This slide outlines the tangible benefits of Zava\u0027s circular device program. Refurbished laptops offer a cost-effective way to keep technology updated. The take-back service not only recycles or repairs devices but also reassures data integrity and reuse. Transparency and trust in data handling are achieved through annual reporting. On-device AI tools provide much-needed support in areas with weak internet connectivity. All while data privacy is maintained by avoiding data storage in the cloud.",
+          "Tokens": 154,
+          "TokensPerSecond": 30.7
+        },
+        "slide:12:ThreeCards": {
+          "Text": "TITLE: Tangible Outcomes\n\nCARD: Cost Savings | Refurbished devices reduce spending on new technology. High costs of tech replaced frequently.\n\nCARD: Environmental Impact | Refurbished program cuts down electronic waste and carbon footprint. Sustainable choice benefits planet.\n\nCARD: Data Privacy | Keeping data on devices secures information from data mining and cyber threats. Privacy ensured for schools and pupils.\n\nNOTES: Emphasize financial and ecological advantages. Highlight data protection to reassure stakeholders. Keep explanation concise and persuasive.",
+          "Tokens": 100,
+          "TokensPerSecond": 27.4
+        },
+        "notes:12:ThreeCards": {
+          "Text": "NOTES: Sustainable tech is key to modern education. With Zava\u0027s circular device program, schools like Fabrikam can achieve cost savings and environmental goals. Refurbished laptops keep data safe and reduce electronic waste. Let\u0027s discuss how Zava can help schools embrace sustainable technology.",
+          "Tokens": 55,
+          "TokensPerSecond": 25
+        },
+        "slide:13:Closing": {
+          "Text": "TITLE: Tangible Outcomes and Next Steps\n\nMESSAGE: Refurbished devices keep data safe and reduce e-waste; let\u0027s expand the program.\n\n- Invite partners to a workshop on sustainable tech in schools.\n- Schedule a session for teachers to learn about data privacy and device maintenance.\n- Organize a hands-on event to showcase refurbished devices and their benefits. \n\nNOTES: This slide summarizes the program\u0027s success in keeping devices in use and protecting data privacy. Next steps involve engaging partners and teachers to deepen understanding and expand the program to more schools.",
+          "Tokens": 110,
+          "TokensPerSecond": 28.6
+        }
+      },
+      "Label": "Recorded on this PC\u0027s GPU with phi-4-mini, 16 Dec 2026 11:31"
+    },
+    {
+      "Fingerprint": "rollingoutaipcstoourfieldengineersin2027|12|Internal|Balanced|TalkingPoints|True",
+      "Topic": "Rolling out AI PCs to our field engineers in 2027",
+      "SlideCount": 12,
+      "Audience": "Internal",
+      "Detail": "Balanced",
+      "Notes": "TalkingPoints",
+      "Model": "phi-4-mini",
+      "ModelId": "Phi-4-mini-instruct-generic-gpu:5",
+      "Device": "GPU",
+      "Accelerator": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
+      "ExecutionProvider": "WebGPU",
+      "RecordedAt": "2026-12-16T11:30:10.0942019Z",
+      "Calls": {
+        "outline": {
+          "Text": "DECK TITLE: AI PC Rollout Plan\n\nSUBTITLE: Transform Field Work in 2027\n\nSLIDE 1: Setting the Scene | The transition to AI PCs is a response to emerging tech trends and operational demands in our industry.\n\nSLIDE 2: Three Waves | We plan to roll out 600 AI PCs in North (Jan), South (Mar), Central (May).\n\nSLIDE 3: Current Challenge | Field engineers rely on laptops for data and task management, limiting productivity and flexibility.\n\nCurrent Approach | Centralized data storage and manual task handling create inefficiencies and data silos.\n\nSLIDE 4: Pillars of Plan | (1) AI PC devices and imaging by Tom (2) Offline assistance training by Grace (3) Enrolment strategy by Priya.\n\nSLIDE 5: Delivery Steps | (1) Finalize wave plans and budget (2) Begin North wave rollout and training (3) South wave rollout and training (4) Central wave rollout and training.\n\nSLIDE 6: Team Benefits | Field engineers will benefit from improved data handling and task execution autonomy.\n\nSLIDE 7: Big Idea | Empower our field engineers with cutting-edge technology to drive operational excellence.\n\nSLIDE 8: In Practice | Imagine a field engineer in North returning to the office and instantly accessing data and task information to optimize operations.\n\nSLIDE 9: Measurable Outcomes | (1) Increased data handling efficiency (2) Enhanced task execution autonomy (3) Improved operational decision-making.\n\nSLIDE 10: Next Steps and Owners | Approve wave plans and training budget by end of month. Priya to oversee wave plans and budget. Tom to handle devices and imaging rollout. Grace to train for offline assistance.\n\nOPENING NOTES: Let\u0027s discuss our strategy for rolling out AI PCs to our field engineers in 2027 and the benefits and challenges associated with this transition.",
+          "Tokens": 384,
+          "TokensPerSecond": 34.8
+        },
+        "slide:3:Bullets": {
+          "Text": "TITLE: Setting the Scene\n\n- Emerging tech trends drive PC upgrades.\n- Field engineers\u0027 operational demands increase.\n- Transition to AI PCs essential for efficiency.\n- Stakeholders\u0027 expectations drive PC improvements.\n\nNOTES: Emerging tech trends and operational demands necessitate PC upgrades. Stakeholders expect PC improvements to meet rising demands. Transition to AI PCs is essential for operational efficiency and meeting expectations. This sets the context for our upcoming rollout plan.",
+          "Tokens": 87,
+          "TokensPerSecond": 29.7
+        },
+        "slide:4:KeyStat": {
+          "Text": "TITLE: Three Waves Rollout Schedule\nSTAT: 600 AI PCs rolled out in three phases\nLABEL: Distribution Timeline and Volume\n\n- North wave in January sets the pace for the rollout.\n- South wave in March follows the North wave to expand coverage.\n- Central wave in May finalizes the rollout and maximizes reach.\n\nNOTES: This slide summarizes the phased rollout plan for the 600 AI PCs. It sets expectations for the timeline and volume of distribution. This information is key for understanding the scale and phasing of our rollout strategy.",
+          "Tokens": 110,
+          "TokensPerSecond": 30.2
+        },
+        "slide:5:TwoColumn": {
+          "Text": "TITLE: Current Challenge\n\nLEFT: Current IT Reliance\n- Field engineers depend solely on laptops for data and task handling.\n- Limited productivity and flexibility in data-intensive tasks.\n- High risk of data loss and task disruption in rural areas.\n\nRIGHT: Enhanced Productivity and Flexibility\n- Field engineers can instantly convert spoken notes to task orders.\n- Increased data handling efficiency and task execution flexibility.\n- Reduced data loss risk and task disruption in rural settings.\n\nNOTES: Field engineers currently face data handling and task execution challenges. Transitioning to AI PCs promises improved data handling and task flexibility. Additionally, rural data handling and task execution risks can be mitigated. This slide contrasts the current IT reliance and associated challenges with the improved productivity and flexibility offered by the transition to AI PCs.",
+          "Tokens": 155,
+          "TokensPerSecond": 32.6
+        },
+        "slide:6:ThreeCards": {
+          "Text": "TITLE: Pillars of Plan\n\nCARD: AI PC devices and imaging | Tom\u0027s task to equip and maintain devices\n\nCARD: Offline assistance training | Grace\u0027s role to train engineers on the new system\n\nCARD: Enrolment strategy | Priya\u0027s plan to systematically roll-out devices and training\n\nNOTES: This slide summarizes the three key elements of our rollout strategy. Tom will handle the technical side, ensuring our AI PC devices are ready and maintained. Grace will train our engineers to effectively use the offline assistance feature. Priya will oversee the enrolment strategy to ensure a smooth transition and maximum coverage. All three tasks must be executed in tandem to achieve our goals.",
+          "Tokens": 135,
+          "TokensPerSecond": 32.1
+        },
+        "slide:7:Process": {
+          "Text": "TITLE: Delivery Steps\n\nSTEP: Finalize Plans | Approve wave plans and training budget\n\nSTEP: North Wave Preparation | Begin North wave rollout and training\n\nSTEP: South Wave Preparation | South wave rollout and training\n\nSTEP: Central Wave Preparation | Central wave rollout and training\n\nNOTES: This slide outlines the sequential steps for rolling out the AI PCs to our field engineers. Finalizing plans and budget sets the foundation. Preparation phases involve North, South, and Central wave rollouts and corresponding training initiatives. Regular updates and coordination among teams ensure smooth execution and alignment with our goals. Regular check-ins and progress assessments will be key to success. Regular check-ins and progress assessments will be key to success. Regular check-ins and progress assessments will",
+          "Tokens": 148,
+          "TokensPerSecond": 31
+        },
+        "slide:8:Bullets": {
+          "Text": "TITLE: Team Benefits\n\n- Enhanced data accuracy and task completion\n- Greater autonomy in data handling and task execution\n- Improved productivity and decision-making capabilities\n\nNOTES: Field engineers will benefit from improved data handling and task execution autonomy. This means they can work more independently and effectively. The transition to AI PCs will empower our teams to perform tasks with greater precision and confidence.",
+          "Tokens": 75,
+          "TokensPerSecond": 15.3
+        },
+        "slide:9:Statement": {
+          "Text": "TITLE: Big Idea\nSTATEMENT: Empower field engineers to achieve operational excellence.\nNOTES: This message encapsulates our commitment to enhancing productivity and precision in our services. By equipping our engineers with AI-powered technology, we\u0027re not just modernizing our operations \u2014 we\u0027re setting a new standard for excellence in our industry.",
+          "Tokens": 63,
+          "TokensPerSecond": 14.8
+        },
+        "slide:10:Bullets": {
+          "Text": "TITLE: In Practice\n\n- Field engineer logs in to the AI PC.\n- Work orders appear from spoken notes.\n- Real-time data syncs to optimize tasks.\n- Seamless transition to improved productivity.\n\nNOTES: Here, a North returning engineer uses the AI PC to instantly review task progress and data changes made by colleagues. This transition boosts efficiency and collaboration.",
+          "Tokens": 73,
+          "TokensPerSecond": 15.8
+        },
+        "notes:10:Bullets": {
+          "Text": "NOTES: As we roll out our AI PCs to our field engineers, envision the North returning to work and instantly accessing data and task information. This transition marks a significant step towards improved productivity and operational optimization. Our team has meticulously planned the rollout to ensure a smooth transition and maximum efficiency.",
+          "Tokens": 58,
+          "TokensPerSecond": 15.5
+        },
+        "slide:11:ThreeCards": {
+          "Text": "TITLE: Measurable Outcomes\n\nCARD: Data handling | Increased data handling efficiency shows improved task completion and data integrity.\n\nCARD: Task execution | Enhanced task execution autonomy reflects the engineers\u0027 ability to perform tasks independently.\n\nCARD: Operational decisions | Improved operational decision-making indicates better judgment in task prioritization and execution.\n\nNOTES: Observing data handling efficiency allows us to gauge the reduction in data-related errors and task completion times. Enhanced task execution autonomy measures the engineers\u0027 capability to work independently without constant guidance. Improved operational decision-making assesses the accuracy and relevance of task prioritization and execution by our engineers.",
+          "Tokens": 120,
+          "TokensPerSecond": 15.4
+        },
+        "slide:12:Closing": {
+          "Text": "TITLE: Next Steps and Owners\n\nMESSAGE: Approve plans and budget to ensure smooth rollout and training.\n\n- Priya to approve wave plans and training budget by end of month.\n- Tom to execute North wave rollout and handle imaging issues.\n- Grace to design and execute training program for offline assistance.\n\nNOTES: This slide summarizes the upcoming actions and responsible team members. Immediate approval and execution of plans and budget is crucial for meeting our rollout and training objectives. Regular check-ins and progress updates will be essential to overcome challenges and achieve our goals.",
+          "Tokens": 109,
+          "TokensPerSecond": 15.6
+        }
+      },
+      "Label": "Recorded on this PC\u0027s GPU with phi-4-mini, 16 Dec 2026 11:30"
+    }
+  ]
+}

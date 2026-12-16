@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+models/*.onnx
+models/*.bin
+*.env
+Decks/*.pptx
+Decks/previews/
+artifacts/
+Templates/My templates/
+*.tmp
